@@ -25,7 +25,6 @@ El valor propuesto no consiste únicamente en responder consultas, sino en **con
 
 - **[Abrir demostración del proyecto](https://id-preview--52d9e69e-6d95-4cb0-b499-ce3f2c56c31a.lovable.app/)**
 - **[Ir al caso de uso: tickets acumulados](https://id-preview--52d9e69e-6d95-4cb0-b499-ce3f2c56c31a.lovable.app/casos/tickets)**
-- **[Editar el prototipo en Lovable](https://lovable.dev/projects/52d9e69e-6d95-4cb0-b499-ce3f2c56c31a)** (requiere acceso al proyecto).
 
 ### Capturas del prototipo
 
