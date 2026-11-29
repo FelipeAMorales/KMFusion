@@ -56,8 +56,6 @@ El recorrido principal comprende **14 pantallas**:
 
 La Radiografía explora cuatro líneas: incidentes aparentemente independientes, concentración de conocimiento, retrasos operacionales y automatización. Se distingue entre **observaciones simuladas**, **hipótesis por validar** y **acciones que requieren aprobación**.
 
-La entrevista **no pregunta al usuario qué descubrimiento le gustaría recibir para sorprenderse**. El hallazgo inesperado aparece después de la configuración y del análisis simulado de las fuentes autorizadas.
-
 ### 2. Caso de uso 1 · Tickets acumulados
 
 **Pregunta inicial del usuario:**
