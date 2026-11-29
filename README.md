@@ -23,8 +23,8 @@ El valor propuesto no consiste únicamente en responder consultas, sino en **con
 
 ## 🖥️ Demostración
 
-- **[Abrir demostración del proyecto](https://id-preview--52d9e69e-6d95-4cb0-b499-ce3f2c56c31a.lovable.app/)**
-- **[Ir al caso de uso: tickets acumulados](https://id-preview--52d9e69e-6d95-4cb0-b499-ce3f2c56c31a.lovable.app/casos/tickets)**
+- **[Abrir demostración del proyecto](https://mkfusion.lovable.app/)**
+- **[Ir al caso de uso: tickets acumulados](https://mkfusion.lovable.app/casos/tickets)**
 
 ### Capturas del prototipo
 
