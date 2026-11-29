@@ -29,19 +29,13 @@ El valor propuesto no consiste únicamente en responder consultas, sino en **con
 
 > El primer enlace es una **vista previa de Lovable**, no una URL pública publicada de forma independiente. Su acceso puede depender de los permisos de la cuenta. Para el pitch, se recomienda publicar el proyecto y reemplazar la URL por la versión pública.
 
-### Capturas
+### Capturas del prototipo
 
-Las pantallas iniciales del onboarding están disponibles como recursos de imagen en `src/assets/onboarding/`. El resto de las interfaces relevantes se encuentra implementado como componentes React. Para mostrar capturas directamente dentro de GitHub, exportarlas a `docs/screenshots/` y después activar estas referencias:
-
-```md
-<!-- Al agregar las capturas al repositorio: -->
 ![Entrevista de Myko](docs/screenshots/entrevista-myko.png)
 ![Radiografía Inteligente](docs/screenshots/radiografia.png)
 ![Caso de uso: simulación](docs/screenshots/tickets-escenarios.png)
 ![Caso de uso: resultados](docs/screenshots/tickets-resultados.png)
-```
 
-No se incluyen enlaces a imágenes de `docs/screenshots/` hasta que esos archivos existan.
 
 ## ✨ Funcionalidades demostradas
 
