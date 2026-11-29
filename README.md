@@ -27,8 +27,6 @@ El valor propuesto no consiste únicamente en responder consultas, sino en **con
 - **[Ir al caso de uso: tickets acumulados](https://id-preview--52d9e69e-6d95-4cb0-b499-ce3f2c56c31a.lovable.app/casos/tickets)**
 - **[Editar el prototipo en Lovable](https://lovable.dev/projects/52d9e69e-6d95-4cb0-b499-ce3f2c56c31a)** (requiere acceso al proyecto).
 
-> El primer enlace es una **vista previa de Lovable**, no una URL pública publicada de forma independiente. Su acceso puede depender de los permisos de la cuenta. Para el pitch, se recomienda publicar el proyecto y reemplazar la URL por la versión pública.
-
 ### Capturas del prototipo
 
 ![Entrevista de Myko](docs/screenshots/entrevista-myko.png)
