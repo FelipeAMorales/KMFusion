@@ -95,8 +95,6 @@ Estos valores **no son resultados de una operación real**. La reducción se rep
 
 ## 🧰 Tecnologías utilizadas
 
-Stack confirmado a partir del `package.json` del proyecto:
-
 | Categoría | Tecnologías |
 | --- | --- |
 | Aplicación | React 19, TypeScript 5, TanStack Router / TanStack Start |
@@ -105,51 +103,6 @@ Stack confirmado a partir del `package.json` del proyecto:
 | Visualizaciones | Componentes React y Recharts (dependencia disponible en el proyecto) |
 | Pruebas | Vitest, Testing Library, jsdom |
 | Plataforma de prototipado | Lovable |
-
-**No se necesita base de datos para la demostración actual**. El caso de uso funciona con datos y reglas locales predefinidos. El onboarding administra parte de su estado en el navegador.
-
-## 🚀 Instalación y ejecución local
-
-### Requisitos
-
-- Git.
-- Node.js en una versión compatible con las dependencias actuales del proyecto (se recomienda una versión LTS reciente).
-- npm, incluido con Node.js.
-
-### Pasos
-
-```bash
-# 1. Clonar el repositorio asociado al proyecto
-# Sustituye la URL de ejemplo por la URL REAL del repositorio GitHub.
-git clone <URL_REAL_DEL_REPOSITORIO>
-
-# 2. Entrar a la carpeta descargada
-cd <NOMBRE_DE_LA_CARPETA>
-
-# 3. Instalar dependencias
-npm install
-
-# 4. Iniciar el servidor de desarrollo
-npm run dev
-```
-
-Abrir la dirección local que indique Vite en la terminal (habitualmente `http://localhost:5173`).
-
-> No se dispone aquí de la URL del repositorio GitHub; por eso **no se inventa una dirección de clonación**. Para ejecutar estos comandos, primero hay que conectar/exportar el proyecto de Lovable a un repositorio accesible.
-
-### Variables de entorno
-
-No se identificó ninguna variable obligatoria para ejecutar el recorrido **simulado** descrito. No debes añadir credenciales reales de Jira, Slack, GitHub u otros servicios: esta demostración no las necesita.
-
-### Comandos disponibles
-
-```bash
-npm run dev       # Desarrollo local
-npm run build     # Compilar para producción
-npm run preview   # Previsualizar la compilación
-npm run test      # Ejecutar las pruebas con Vitest
-npm run lint      # Ejecutar ESLint
-```
 
 ## 🧭 Uso básico
 
@@ -170,41 +123,6 @@ npm run lint      # Ejecutar ESLint
 5. Revisar y aprobar el piloto **en la interfaz simulada**.
 6. Explorar ejecución, seguimiento y resolución parcial.
 
-Para una demostración guiada, la interfaz del caso incluye un **modo demostración** para revisar etapas sin representar una aprobación real.
-
-### Rutas relevantes
-
-```text
-/                  Onboarding y Radiografía Inteligente
-/casos             Catálogo de casos de uso
-/casos/tickets     Caso 1: acumulación de tickets (8 etapas)
-```
-
-El parámetro `?etapa=N` se utiliza para navegar entre etapas del caso de tickets; las acciones sensibles siguen las restricciones de la interfaz.
-
-## 📁 Estructura principal del proyecto
-
-```text
-src/
-├── assets/
-│   ├── brand/                 # Recursos visuales de Mycelium y agentes
-│   └── onboarding/            # Imágenes de referencia del onboarding
-├── components/
-│   ├── onboarding/            # Entrevista, permisos, conocimiento y hallazgos
-│   └── casos/
-│       ├── TicketsCase.tsx    # Navegación y estado del caso de tickets
-│       ├── stages.tsx         # Ocho etapas del caso de uso
-│       └── kit.tsx            # Componentes visuales reutilizables
-├── lib/
-│   ├── interview.ts          # Reglas de la entrevista adaptativa
-│   └── tickets-case.ts       # Datos ficticios y funciones de escenarios
-├── routes/
-│   ├── index.tsx             # Ruta /
-│   ├── casos.index.tsx       # Ruta /casos
-│   └── casos.tickets.tsx     # Ruta /casos/tickets
-└── test/                     # Pruebas del onboarding y del caso de uso
-```
-
 ## 🔒 Seguridad, alcance y limitaciones
 
 - **Fuentes e integraciones:** todos los registros y estados de conexión son ilustrativos. No hay acceso en vivo a Jira, Jenkins, GitHub, Slack ni Drive.
@@ -212,34 +130,8 @@ src/
 - **IA y descubrimiento:** el comportamiento de Mycelium está guionado mediante datos y reglas del prototipo; no demuestra inferencia autónoma en un entorno productivo.
 - **Simulaciones:** las cifras dependen de supuestos simplificados y no constituyen predicciones garantizadas.
 - **Resolución:** el resultado presentado es una resolución **parcial y ficticia** de un piloto, no un cambio aplicado en una empresa real.
-- **Privacidad:** no introducir datos empresariales sensibles ni credenciales reales en esta demostración.
+- **Privacidad:** no introducir datos empresariales sensibles ni credenciales reales en esta demostración..
 
-## 🧪 Pruebas y calidad
-
-El proyecto dispone de pruebas para las reglas de la entrevista, conexiones/permisos, análisis, navegación y caso de uso de tickets. Para ejecutarlas:
-
-```bash
-npm run test
-npm run lint
-npm run build
-```
-
-Estos comandos permiten validar el código en el entorno local; el README no presupone que todas las pruebas hayan sido ejecutadas en la máquina de quien lo instala.
-
-## 🗺️ Próximos pasos
-
-- Incorporar evidencias y capturas exportadas al repositorio.
-- Mejorar la trazabilidad entre fuentes y hallazgos simulados.
-- Incorporar los otros dos casos propuestos: **«¿En qué quedó lo del problema de autenticación que vimos la semana pasada?»** y **«¿Por qué tardamos tanto en pasar un cambio a producción?»**.
-- Si el proyecto pasa de prototipo a producto: desarrollar conectores autenticados, controles de acceso, análisis con fuentes reales, auditoría y validación de recomendaciones.
-
-## 🤝 Contribución
-
-Este es un proyecto de hackatón. Las contribuciones pueden proponerse mediante *issues* y *pull requests* **si el equipo habilita un repositorio colaborativo**. Se recomienda describir el cambio, adjuntar evidencia visual cuando corresponda y ejecutar `npm run test`, `npm run lint` y `npm run build` antes de solicitar revisión.
-
-## ⚖️ Licencia
-
-**Pendiente de definir por el equipo.** No se ha verificado un archivo `LICENSE` ni una autorización para publicar este prototipo bajo MIT u otra licencia. Hasta que se establezca una licencia explícita, **no debe asumirse que el código tiene licencia de uso o redistribución abierta**. El equipo también debe respetar los derechos de marca y de los recursos visuales de Mycelium.
 
 ## 🙌 Créditos
 
