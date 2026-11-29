@@ -105,7 +105,7 @@ Estos valores **no son resultados de una operación real**. La reducción se rep
 
 ### Recorrido A — Onboarding
 
-1. Abrir `/`.
+1. Abrir `https://id-preview--52d9e69e-6d95-4cb0-b499-ce3f2c56c31a.lovable.app/`.
 2. Completar la entrevista con Myko; las preguntas cambian según las prioridades seleccionadas.
 3. Explorar la conexión simulada de herramientas y confirmar permisos de lectura.
 4. Consultar el mapa de conocimiento y ejecutar el análisis inicial de demostración.
@@ -113,7 +113,7 @@ Estos valores **no son resultados de una operación real**. La reducción se rep
 
 ### Recorrido B — Tickets acumulados
 
-1. Abrir `/casos/tickets`.
+1. Abrir `https://id-preview--52d9e69e-6d95-4cb0-b499-ce3f2c56c31a.lovable.app/casos/tickets`.
 2. Enviar la pregunta sobre la acumulación de tickets.
 3. Avanzar por investigación, diagnóstico y evidencias.
 4. Comparar escenarios; la recomendación del prototipo es **validación por criticidad**.
